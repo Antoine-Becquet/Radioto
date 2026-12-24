@@ -43,4 +43,4 @@ You can download the latest version of the application from the [GitHub Releases
 
 ## 📄 License
 
-*(You should choose a license for your project, for example, MIT or Apache 2.0)*
+This project is licensed under the [MIT License](LICENSE).
