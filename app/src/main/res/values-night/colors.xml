@@ -1,36 +1,29 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Palette de base (VALEURS SPÉCIFIQUES POUR LE MODE NUIT) -->
-    <color name="purple_primary">#FFBB86FC</color>
-    <color name="teal_secondary">#FF03DAC5</color>
-    <color name="red_error">#CF6679</color>
+    <color name="purple_primary">#FFD0BCFF</color>
+    <color name="teal_secondary">#FFCCC2DC</color>
+    <color name="red_error">#FFF2B8B5</color>
 
-    <!-- Couleurs sémantiques "On" (texte/icônes sur les couleurs primaires/secondaires/etc.) -->
-    <!-- Celles-ci dépendent des couleurs de base ci-dessus. -->
-    <color name="on_primary_color">@color/seed_black</color>
-    <color name="on_secondary_color">@color/seed_black</color>
-    <color name="on_error_color">@color/seed_black</color>
+    <color name="on_primary_color">#FF381E72</color>
+    <color name="on_secondary_color">#FF332D41</color>
+    <color name="on_error_color">#FF601410</color>
 
-    <!-- Couleurs de fond et de surface pour le MODE NUIT -->
-    <color name="app_background">#121212</color>
-    <color name="on_background_color">@color/seed_white</color>
-    <color name="surface_color">#212121</color>
-    <color name="on_surface_color">@color/seed_white</color>
+    <color name="app_background">#FF141218</color>
+    <color name="on_background_color">#FFE6E1E5</color>
+    <color name="surface_color">#FF141218</color>
+    <color name="on_surface_color">#FFE6E1E5</color>
 
-    <!-- Couleurs de "container" pour le MODE NUIT -->
-    <color name="primary_container_color">#38006E</color>
-    <color name="on_primary_container_color">#EADDFF</color>
-    <color name="secondary_container_color">#004F48</color>
-    <color name="on_secondary_container_color">#A0ECE2</color>
-    <color name="error_container_color">#93000A</color>
-    <color name="on_error_container_color">#FFDAD6</color>
+    <color name="primary_container_color">#FF4F378B</color>
+    <color name="on_primary_container_color">#FFEADDFF</color>
+    <color name="secondary_container_color">#FF4A4458</color>
+    <color name="on_secondary_container_color">#FFE8DEF8</color>
+    <color name="error_container_color">#FF8C1D18</color>
+    <color name="on_error_container_color">#FFF9DEDC</color>
 
-    <!-- Variantes de surface et contours pour le MODE NUIT -->
-    <color name="surface_variant_color">#424242</color>
-    <color name="on_surface_variant_color">#BDBDBD</color>
-    <color name="outline_color">#9E9E9E</color>
-    <color name="outline_variant_color">#616161</color>
+    <color name="surface_variant_color">#FF49454F</color>
+    <color name="on_surface_variant_color">#FFCAC4D0</color>
+    <color name="outline_color">#FF938F99</color>
+    <color name="outline_variant_color">#FF49454F</color>
 
-    <!-- Couleur spécifique pour le texte en surbrillance des tuiles (si utilisé) -->
-    <color name="tile_highlight_text">@color/seed_white</color>
+    <color name="tile_highlight_text">#FFE6E1E5</color>
 </resources>

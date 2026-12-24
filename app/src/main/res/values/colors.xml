@@ -1,39 +1,32 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
-    <!-- Couleurs de base absolues -->
     <color name="seed_black">#FF000000</color>
     <color name="seed_white">#FFFFFFFF</color>
 
-    <!-- Palette de base (VALEURS SPÉCIFIQUES POUR LE MODE CLAIR) -->
-    <color name="purple_primary">#FF6200EE</color> <!-- Violet standard -->
-    <color name="teal_secondary">#FF03DAC6</color>  <!-- Turquoise standard -->
-    <color name="red_error">#B00020</color>       <!-- Rouge d'erreur standard -->
+    <color name="purple_primary">#FF6750A4</color>
+    <color name="teal_secondary">#FF625B71</color>
+    <color name="red_error">#FFB3261E</color>
 
-    <!-- Couleurs sémantiques "On" (texte/icônes sur les couleurs primaires/secondaires/etc.) -->
-    <color name="on_primary_color">@color/seed_white</color>   <!-- Texte blanc sur primaire -->
-    <color name="on_secondary_color">@color/seed_black</color> <!-- Texte noir sur secondaire -->
-    <color name="on_error_color">@color/seed_white</color>     <!-- Texte blanc sur erreur -->
+    <color name="on_primary_color">#FFFFFFFF</color>
+    <color name="on_secondary_color">#FFFFFFFF</color>
+    <color name="on_error_color">#FFFFFFFF</color>
 
-    <!-- Couleurs de fond et de surface pour le MODE CLAIR -->
-    <color name="app_background">#FFFFFFFF</color>          <!-- Fond d'application blanc -->
-    <color name="on_background_color">@color/seed_black</color> <!-- Texte noir sur fond blanc -->
-    <color name="surface_color">#FFFFFFFF</color>           <!-- Surface blanche -->
-    <color name="on_surface_color">@color/seed_black</color>  <!-- Texte noir sur surface blanche -->
+    <color name="app_background">#FFFEF7FF</color>
+    <color name="on_background_color">#FF1D1B20</color>
+    <color name="surface_color">#FFFEF7FF</color>
+    <color name="on_surface_color">#FF1D1B20</color>
 
-    <!-- Couleurs de "container" pour le MODE CLAIR -->
-    <color name="primary_container_color">#FFBBDEFB</color>   <!-- Conteneur clair pour primaire -->
-    <color name="on_primary_container_color">#FF001D36</color> <!-- Texte sombre sur primary_container_color -->
-    <color name="secondary_container_color">#FFDDEFEF</color>  <!-- Conteneur clair pour secondaire -->
-    <color name="on_secondary_container_color">#FF002022</color> <!-- Texte sombre sur secondary_container_color -->
-    <color name="error_container_color">#FFFFDAD6</color>      <!-- Conteneur clair pour erreur -->
-    <color name="on_error_container_color">#FF410002</color>   <!-- Texte sombre sur error_container_color -->
+    <color name="primary_container_color">#FFEADDFF</color>
+    <color name="on_primary_container_color">#FF21005D</color>
+    <color name="secondary_container_color">#FFE8DEF8</color>
+    <color name="on_secondary_container_color">#FF1D192B</color>
+    <color name="error_container_color">#FFF9DEDC</color>
+    <color name="on_error_container_color">#FF410E0B</color>
 
-    <!-- Variantes de surface et contours pour le MODE CLAIR -->
-    <color name="surface_variant_color">#FFE0E0E0</color>     <!-- Variante de surface claire -->
-    <color name="on_surface_variant_color">#FF424242</color>  <!-- Texte plus sombre sur surface_variant_color -->
-    <color name="outline_color">#FF757575</color>            <!-- Contour visible sur fond clair -->
-    <color name="outline_variant_color">#FFBDBDBD</color>      <!-- Variante de contour -->
+    <color name="surface_variant_color">#FFE7E0EC</color>
+    <color name="on_surface_variant_color">#FF49454F</color>
+    <color name="outline_color">#FF79747E</color>
+    <color name="outline_variant_color">#FFCAC4D0</color>
 
-    <!-- Couleur spécifique pour le texte en surbrillance des tuiles (si utilisé) -->
-    <color name="tile_highlight_text">@color/seed_black</color>
+    <color name="tile_highlight_text">#FF1D1B20</color>
 </resources>
