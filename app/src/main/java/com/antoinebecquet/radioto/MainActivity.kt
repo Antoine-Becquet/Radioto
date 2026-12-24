@@ -9,10 +9,12 @@ import android.widget.Button
 import android.widget.ImageButton
 import android.widget.ImageView
 import android.widget.TextView
-import androidx.appcompat.app.AlertDialog
 import androidx.appcompat.app.AppCompatActivity
 import androidx.appcompat.widget.SearchView
 import androidx.constraintlayout.widget.ConstraintLayout
+import androidx.core.view.ViewCompat
+import androidx.core.view.WindowCompat
+import androidx.core.view.WindowInsetsCompat
 import androidx.lifecycle.lifecycleScope
 import androidx.media3.common.MediaItem
 import androidx.media3.common.MediaMetadata
@@ -25,6 +27,8 @@ import androidx.recyclerview.widget.RecyclerView
 import com.antoinebecquet.radioto.data.ApiCountry
 import com.antoinebecquet.radioto.data.RetrofitInstance
 import com.bumptech.glide.Glide
+import com.google.android.material.color.DynamicColors
+import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.google.common.util.concurrent.ListenableFuture
 import com.google.common.util.concurrent.MoreExecutors
 import kotlinx.coroutines.launch
@@ -53,8 +57,17 @@ class MainActivity : AppCompatActivity() {
     private lateinit var playPauseButton: ImageButton
 
     override fun onCreate(savedInstanceState: Bundle?) {
+        DynamicColors.applyToActivityIfAvailable(this)
         super.onCreate(savedInstanceState)
+        WindowCompat.setDecorFitsSystemWindows(window, false)
         setContentView(R.layout.activity_main)
+
+        val mainRoot = findViewById<View>(R.id.mainRoot)
+        ViewCompat.setOnApplyWindowInsetsListener(mainRoot) { view, windowInsets ->
+            val insets = windowInsets.getInsets(WindowInsetsCompat.Type.systemBars())
+            view.setPadding(insets.left, insets.top, insets.right, insets.bottom)
+            WindowInsetsCompat.CONSUMED
+        }
 
         stationRecyclerView = findViewById(R.id.stationRecyclerView)
         searchView = findViewById(R.id.searchView)
@@ -168,7 +181,7 @@ class MainActivity : AppCompatActivity() {
             val countryNames = countries.map { it.name }.toTypedArray()
             val selectedIndex = countries.indexOf(selectedCountry)
 
-            AlertDialog.Builder(this)
+            MaterialAlertDialogBuilder(this)
                 .setTitle("Select a Country")
                 .setSingleChoiceItems(countryNames, selectedIndex) { dialog, which ->
                     selectedCountry = countries[which]
